@@ -1,0 +1,11 @@
+"State","Incidence_Rate","Mortality_Rate","Priority_Score","Female_Pop_40plus","Unscreened_Percent","Unscreened_Population","X","X.1","Units_Allocated","Screenings","Cost","Budget_Share_Pct"
+"Delaware",147.9,22.6,3342.54,500000,28,140000,NA,NA,8,8000,1200000,24
+"Minnesota",145.1,21.9,3177.69,2800000,25,700000,NA,NA,8,8000,1200000,24
+"Maryland",144.6,21.4,3094.44,3100000,26,806000,NA,NA,3,3000,450000,9
+"Connecticut",148.1,24.3,3598.83,1850000,24,444000,NA,NA,2,2000,3e+05,6
+"New Hampshire",144,21.1,3038.4,700000,24,168000,NA,NA,2,2000,3e+05,6
+"New Jersey",143.6,21,3015.6,4500000,27,1215000,NA,NA,2,2000,3e+05,6
+"Rhode Island",143.2,20.9,2992.88,550000,25,137500,NA,NA,2,2000,3e+05,6
+"Vermont",142.7,20.7,2953.89,350000,23,80500,NA,NA,2,2000,3e+05,6
+"North Carolina",140.9,20.7,2916.63,5200000,28,1456000,NA,NA,2,2000,3e+05,6
+"New York",140.8,20.5,2886.4,10000000,26,2600000,NA,NA,2,2000,3e+05,6
