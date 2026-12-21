@@ -60,3 +60,33 @@ Across the three budget scenarios, an additional $1 million in funding increases
 **Course:** MSBA 204 - Decision Analytics  
 **Project Type:** Individual Project  
 **Author:** Anagha Kuzikktil
+
+## Data Visualizations
+
+### Mobile Mammography Unit Allocation
+![Unit Allocation](Visualizations/allocation_chart.png)
+
+### Breast Cancer Priority Score by State
+![Priority Score](Visualizations/priority_score_chart.png)
+
+### Budget Sensitivity Analysis
+![Sensitivity Analysis](Visualizations/sensitivity_chart.png)
+
+### Budget Utilization
+![Budget Utilization](Visualizations/budget_utilization_chart.png)
+
+## Model Verification & Limitations
+
+The original solver output allocated 33 mobile units, achieving 99% budget utilization and 33,000 projected annual screenings.
+
+Post-solution verification identified a feasible alternative allocation with a higher weighted objective value. This discrepancy is documented in the final report and highlights the importance of independently validating optimization results.
+
+## How to Run the Project
+
+1. Clone or download this repository.
+2. Open Rcode204.R in RStudio.
+3. Set the working directory to the repository folder.
+4. Ensure State_Data.csv is in the working directory.
+5. Run the script to generate optimization results and visualizations.
+
+Required R packages: lpSolve, ggplot2, scales.
